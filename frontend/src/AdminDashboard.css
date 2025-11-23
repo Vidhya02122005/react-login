@@ -1,0 +1,97 @@
+/* src/AdminDashboard.css & src/AdminAllRegisters.css (Unified Dark Admin Pages) */
+
+.admin-dashboard, .registers-container {
+  padding: 60px 40px;
+  background: var(--bg-deep);
+  min-height: 100vh;
+  color: var(--text-white);
+}
+
+.admin-header, .header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--purple-main);
+  padding-bottom: 10px;
+}
+
+.admin-header h1, .header-row h2 {
+  font-size: 2.5rem;
+}
+
+.logout-link, .back-btn {
+  color: var(--pink-accent);
+  font-weight: 600;
+  padding: 8px 15px;
+  border: 1px solid var(--pink-accent);
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+.logout-link:hover, .back-btn:hover {
+  background: var(--pink-accent);
+  color: var(--text-white);
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.stat-card, .action-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+  border-left: 5px solid var(--purple-main); /* Theme accent */
+}
+
+.action-card {
+  text-decoration: none;
+  color: var(--text-white);
+}
+
+.action-card:hover, .stat-card:hover {
+  transform: translateY(-5px);
+  border-left-color: var(--pink-accent);
+}
+
+.stat-card h3, .action-card h3 { color: var(--text-muted); margin-bottom: 5px; }
+.stat-card p { font-size: 2rem; font-weight: 700; color: var(--pink-accent); }
+
+/* Table Styles (AdminAllRegisters.css) */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05); /* Dark table background */
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-table th, .user-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-table th {
+  background-color: var(--purple-main); /* Purple table header */
+  color: var(--text-white);
+}
+
+.btn-delete {
+  background: var(--pink-accent);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-delete:hover {
+  background: #c91866; /* Darker pink */
+}

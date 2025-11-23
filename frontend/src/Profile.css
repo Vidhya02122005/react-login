@@ -1,0 +1,98 @@
+/* ---------- PAGE BACKGROUND ---------- */
+.view-profile-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7ff 0%, #ebe1ff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* ---------- PROFILE CARD ---------- */
+.view-profile-card {
+  background: #ffffff;
+  width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- AVATAR ---------- */
+.avatar-circle {
+  width: 110px;
+  height: 110px;
+  background: #6c63ff;
+  color: white;
+  font-size: 45px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px auto;
+}
+
+/* ---------- NAME & EMAIL ---------- */
+.view-profile-card h2 {
+  margin: 10px 0 5px;
+  font-size: 26px;
+  color: #333;
+  font-weight: 600;
+}
+
+.view-profile-card p.email {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ---------- DETAILS SECTION ---------- */
+.details-box {
+  text-align: left;
+  margin-top: 25px;
+  background: #f9f9ff;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #6c63ff;
+}
+
+.details-row {
+  margin-bottom: 12px;
+}
+
+.details-row strong {
+  color: #333;
+  display: inline-block;
+  width: 140px;
+}
+
+.details-row span {
+  color: #555;
+}
+
+/* ---------- BUTTON ---------- */
+.btn-edit-profile {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-edit-profile:hover {
+  background: #584de2;
+}

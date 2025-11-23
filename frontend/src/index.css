@@ -1,0 +1,36 @@
+/* src/index.css - Set Global Variables and Base Theme */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&display=swap');
+
+:root {
+  --bg-deep: #050505; /* Primary Dark Background */
+  --purple-main: #7209b7; /* Primary Purple Accent */
+  --pink-accent: #f72585; /* Secondary Pink Accent */
+  --cyan-accent: #4cc9f0; /* Light Accent */
+  --glass-bg: rgba(255, 255, 255, 0.03); /* Transparent background for cards/forms */
+  --glass-border: rgba(255, 255, 255, 0.1); /* Light border */
+  --text-white: #ffffff;
+  --text-muted: #94A3B8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-deep);
+  font-family: 'Outfit', sans-serif;
+  color: var(--text-white);
+}
+
+/* Global Link Styling */
+a {
+  color: var(--pink-accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--purple-main);
+}

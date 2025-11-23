@@ -1,5 +1,26 @@
 {
   "name": "react-login",
   "version": "0.1.0",
-  "private": true
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vidhya02122005/react-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vidhya02122005/react-login/issues"
+  },
+  "homepage": "https://github.com/Vidhya02122005/react-login#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "sqlite": "^5.1.1"
+  }
 }

@@ -1,0 +1,123 @@
+/* src/AdminLogin.css & src/AdminRegister.css (Exact Dashboard Theme) */
+/* Requires index.css variables for colors */
+
+/* --- SHARED BACKGROUND & ANIMATION STYLES (Copied from Dashboard.css) --- */
+.auth-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; 
+  padding: 20px;
+}
+
+.background-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.grid-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  z-index: 2;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.6;
+  animation: float 10s infinite alternate;
+}
+
+.blob-1 {
+  top: -10%; left: -10%; width: 50vw; height: 50vw;
+  background: var(--purple-main);
+  animation-duration: 12s;
+}
+
+.blob-2 {
+  bottom: -10%; right: -10%; width: 40vw; height: 40vw;
+  background: var(--pink-accent);
+  animation-duration: 15s;
+}
+
+.blob-3 {
+  top: 20%; left: 40%; width: 30vw; height: 30vw;
+  background: var(--cyan-accent);
+  opacity: 0.4;
+  animation: float 8s infinite alternate-reverse;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  100% { transform: translate(50px, 50px) rotate(20deg); }
+}
+
+/* --- AUTH FORM STYLES (Content sitting above background) --- */
+.auth-box {
+  position: relative;
+  z-index: 10; 
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px); /* Deeper blur for better contrast */
+  border: 1px solid var(--glass-border);
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.auth-box h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: var(--text-white);
+  border-bottom: 2px solid var(--pink-accent);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--text-white);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-auth {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  transition: all 0.3s;
+  
+  /* Gradient Button */
+  background: linear-gradient(90deg, var(--purple-main), var(--pink-accent));
+  box-shadow: 0 4px 15px rgba(114, 9, 183, 0.6);
+  color: var(--text-white);
+}
+
+.btn-auth:hover {
+  background: linear-gradient(90deg, var(--pink-accent), var(--purple-main));
+  box-shadow: 0 4px 20px rgba(247, 37, 133, 0.8);
+}
